@@ -1,6 +1,6 @@
-Welcome to the AWS-Amplify-Serverless-App-for-SNU-CID-1 wiki!
+Welcome to the AWS-Serverless-App-for-SNU-CID-1 wiki!
 
-# AWS Amplify App for SNU Creative Integrated Design 1 [Developer Guide]
+# AWS Serverless App for SNU Creative Integrated Design 1 [Developer Guide]
 
 ## Table of Contents
 
